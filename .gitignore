@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Test and tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated reports
+data/reports/*.json
+data/reports/*.csv
+
+# Converted and processed documents
+data/converted/
+data/processed/
+
+# Vector databases and local storage
+storage/
+
+# Logs
+*.log
+logs/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+
+# Generated Docling outputs
+data/converted/
+data/reports/docling/
+
+# Persistent local processing state
+storage/registry/
+storage/huggingface/
+
+# Temporary atomic-write files
+*.tmp
+
+.env
+storage/chroma/
+storage/indexing/

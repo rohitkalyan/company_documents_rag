@@ -1,0 +1,46 @@
+{
+  "document_root": "C:\\WorkSpace\\cardinal\\RagSystems\\downloads\\CompanyDocuments",
+  "selection_method": "Automatically selected from Milestone 1 documents.csv",
+  "sample_count": 3,
+  "samples": [
+    {
+      "sample_type": "normal_text",
+      "description": "A normal text-based PDF of manageable size.",
+      "absolute_path": "C:\\WorkSpace\\cardinal\\RagSystems\\downloads\\CompanyDocuments\\invoices\\invoice_11077.pdf",
+      "relative_path": "invoices\\invoice_11077.pdf",
+      "file_name": "invoice_11077.pdf",
+      "page_count": 2,
+      "size_mb": 0.003,
+      "likely_scanned": false,
+      "likely_text_pdf": true,
+      "low_text_page_ratio": 0.0,
+      "sha256": "d364a29a2b1d251bbdace0b529a01df2c0e22bf1663cf5c8c7712f9dfaf965af"
+    },
+    {
+      "sample_type": "large_or_complex",
+      "description": "A large PDF selected to test layout and table-processing behavior.",
+      "absolute_path": "C:\\WorkSpace\\cardinal\\RagSystems\\downloads\\CompanyDocuments\\PurchaseOrders\\purchase_orders_11077.pdf",
+      "relative_path": "PurchaseOrders\\purchase_orders_11077.pdf",
+      "file_name": "purchase_orders_11077.pdf",
+      "page_count": 2,
+      "size_mb": 0.009,
+      "likely_scanned": false,
+      "likely_text_pdf": true,
+      "low_text_page_ratio": 0.0,
+      "sha256": "e4e53075e854c3d8a1c55721c17df1b166fbac0dd5733cdabe7653bc96ae0032"
+    },
+    {
+      "sample_type": "fallback_3",
+      "description": "Fallback document because no additional representative category was available.",
+      "absolute_path": "C:\\WorkSpace\\cardinal\\RagSystems\\downloads\\CompanyDocuments\\Inventory Report\\monthly-Category\\monthly-Category\\StockReport_2016-07_1.pdf",
+      "relative_path": "Inventory Report\\monthly-Category\\monthly-Category\\StockReport_2016-07_1.pdf",
+      "file_name": "StockReport_2016-07_1.pdf",
+      "page_count": 1,
+      "size_mb": 0.002,
+      "likely_scanned": false,
+      "likely_text_pdf": true,
+      "low_text_page_ratio": 0.0,
+      "sha256": "b4d4cb22c1462f2701210c6ee0d6d293938617dd0ee93ba51ad84cf1f2acad06"
+    }
+  ]
+}

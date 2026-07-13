@@ -1,0 +1,1 @@
+﻿document_id,source_file,source_relative_path,source_sha256,docling_json_path,status,error_message,attempts,chunk_count,table_chunk_count,chunks_with_page_numbers,minimum_tokens,maximum_tokens,average_tokens,total_tokens,started_at,completed_at,processing_seconds,chunks_jsonl_path,summary_json_path,configuration_signature,chunking_version

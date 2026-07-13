@@ -1,0 +1,76 @@
+{
+  "generated_at": "2026-07-12T21:13:12.453460+00:00",
+  "status_counts": {
+    "success": 2
+  },
+  "skipped_reasons": {},
+  "summary": {
+    "documents_in_registry": 2,
+    "successful_documents": 2,
+    "failed_documents": 0,
+    "processing_documents": 0,
+    "total_chunks": 2,
+    "combined_jsonl_chunks": 2,
+    "total_tokens": 378,
+    "table_chunks": 2,
+    "combined_jsonl_path": "C:\\WorkSpace\\cardinal\\RagSystems\\poc\\company-documents-rag\\data\\processed\\chunks\\all_chunks.jsonl"
+  },
+  "configuration": {
+    "tokenizer_encoding": "cl100k_base",
+    "max_tokens": 800,
+    "merge_peers": true,
+    "repeat_table_header": true,
+    "omit_header_on_overflow": false,
+    "minimum_characters": 20
+  },
+  "records": [
+    {
+      "document_id": "914aafec3281cabc63dc408ebd911d4e276221e52f61f96da6b9dc6b63a5b0b2",
+      "source_file": "StockReport_2016-07_1.pdf",
+      "source_relative_path": "Inventory Report/monthly-Category/monthly-Category/StockReport_2016-07_1.pdf",
+      "source_sha256": "b4d4cb22c1462f2701210c6ee0d6d293938617dd0ee93ba51ad84cf1f2acad06",
+      "docling_json_path": "C:\\WorkSpace\\cardinal\\RagSystems\\poc\\company-documents-rag\\data\\converted\\json\\Inventory Report\\monthly-Category\\monthly-Category\\StockReport_2016-07_1.json",
+      "status": "success",
+      "error_message": null,
+      "attempts": 1,
+      "chunk_count": 1,
+      "table_chunk_count": 1,
+      "chunks_with_page_numbers": 1,
+      "minimum_tokens": 229,
+      "maximum_tokens": 229,
+      "average_tokens": 229.0,
+      "total_tokens": 229,
+      "started_at": "2026-07-12T21:13:12.232556+00:00",
+      "completed_at": "2026-07-12T21:13:12.346313+00:00",
+      "processing_seconds": 0.07,
+      "chunks_jsonl_path": "C:\\WorkSpace\\cardinal\\RagSystems\\poc\\company-documents-rag\\data\\processed\\chunks\\documents\\Inventory Report\\monthly-Category\\monthly-Category\\StockReport_2016-07_1.chunks.jsonl",
+      "summary_json_path": "C:\\WorkSpace\\cardinal\\RagSystems\\poc\\company-documents-rag\\data\\processed\\chunks\\metadata\\Inventory Report\\monthly-Category\\monthly-Category\\StockReport_2016-07_1.chunking.json",
+      "configuration_signature": "c2257cf4e5a19c2c6231578135226bdce540518e4d1e84f9760476c7c36f2913",
+      "chunking_version": "milestone-4-v1"
+    },
+    {
+      "document_id": "34cb4649801822c4fe51becbec1b5d048b3cfef6996e69789a739d5f9cc39303",
+      "source_file": "StockReport_2016-07_2.pdf",
+      "source_relative_path": "Inventory Report/monthly-Category/monthly-Category/StockReport_2016-07_2.pdf",
+      "source_sha256": "2c3c51a1b667df4423d54ab3ae6de40f76ab67dfc9d69db5962e86c89c5a77e3",
+      "docling_json_path": "C:\\WorkSpace\\cardinal\\RagSystems\\poc\\company-documents-rag\\data\\converted\\json\\Inventory Report\\monthly-Category\\monthly-Category\\StockReport_2016-07_2.json",
+      "status": "success",
+      "error_message": null,
+      "attempts": 1,
+      "chunk_count": 1,
+      "table_chunk_count": 1,
+      "chunks_with_page_numbers": 1,
+      "minimum_tokens": 149,
+      "maximum_tokens": 149,
+      "average_tokens": 149.0,
+      "total_tokens": 149,
+      "started_at": "2026-07-12T21:13:12.365670+00:00",
+      "completed_at": "2026-07-12T21:13:12.402890+00:00",
+      "processing_seconds": 0.032,
+      "chunks_jsonl_path": "C:\\WorkSpace\\cardinal\\RagSystems\\poc\\company-documents-rag\\data\\processed\\chunks\\documents\\Inventory Report\\monthly-Category\\monthly-Category\\StockReport_2016-07_2.chunks.jsonl",
+      "summary_json_path": "C:\\WorkSpace\\cardinal\\RagSystems\\poc\\company-documents-rag\\data\\processed\\chunks\\metadata\\Inventory Report\\monthly-Category\\monthly-Category\\StockReport_2016-07_2.chunking.json",
+      "configuration_signature": "c2257cf4e5a19c2c6231578135226bdce540518e4d1e84f9760476c7c36f2913",
+      "chunking_version": "milestone-4-v1"
+    }
+  ]
+}
